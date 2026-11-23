@@ -1,0 +1,21 @@
+# .NET build output and IDE caches
+**/bin/
+**/obj/
+.dotnet-home/
+.vs/
+.idea/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.user
+*.suo
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Test and local tooling output
+TestResults/
+coverage/

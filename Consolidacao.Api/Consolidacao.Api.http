@@ -1,0 +1,6 @@
+@Consolidacao.Api_HostAddress = http://localhost:5111
+
+GET {{Consolidacao.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

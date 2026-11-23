@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Consolidacao.Api/Consolidacao.Api.csproj" />
+  <Project Path="FluxoCaixa.Contracts/FluxoCaixa.Contracts.csproj" />
+  <Project Path="FluxoCaixa.Tests/FluxoCaixa.Tests.csproj" />
+  <Project Path="Lancamentos.Api/Lancamentos.Api.csproj" />
+</Solution>
